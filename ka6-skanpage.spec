@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.13.0
 %define		qtver		6.8
 %define		kaname		skanpage
 Summary:	A multi-page scanning application
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	eb2146c17430839f83f5bf7f727f1177
+# Source0-md5:	c25e3e3333949fed0a5d6eb2aa0e8dfd
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel
 BuildRequires:	Qt6Gui-devel >= %{qtver}
@@ -112,6 +112,7 @@ rm -rf $RPM_BUILD_ROOT
 %doc README.md
 %attr(755,root,root) %{_bindir}/skanpage
 %{_desktopdir}/org.kde.skanpage.desktop
+%{_datadir}/config.kcfg/skanpage_config.kcfg
 %{_iconsdir}/hicolor/48x48/apps/skanpage.png
 %{_iconsdir}/hicolor/scalable/apps/skanpage.svg
 %{_datadir}/metainfo/org.kde.skanpage.appdata.xml
